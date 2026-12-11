@@ -5,10 +5,10 @@ class Solution:
 
         for c in t:
             if c == s[a]:
-                a += 1
+                a = a + 1
             a = max(a, b + 1)
             if c == s[b]:
-                b += 1
+                b = b + 1
             if a == n:
                 return True
         return False
