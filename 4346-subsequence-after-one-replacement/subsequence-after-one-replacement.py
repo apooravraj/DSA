@@ -11,5 +11,4 @@ class Solution:
                 b += 1
             if a == n:
                 return True
-
         return False
